@@ -1,0 +1,37 @@
+<mvc:View
+controllerName="demo.calculator.calculator.controller.RegForm"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+<App>
+<Page title="Registration Form">
+  <content>
+    <VBox class="sapUiSmallMargin" width="20rem">
+        <Title text="RegForm" class="sapUiSmallMarginBottom" />
+        <Input
+            id="name" placeholder="Enter text"  value="{/inputText}" liveChange="onInputChange" />
+         <Input
+            id="surname"
+            placeholder="Enter text" value="{/surnameText}" class="sapUiSmallMarginBottom"
+           />    
+           <Input id="mobileNumner" placeholder="Enter Mobile NUmber" value="{/mobileNumber}" class="sapUiSmallMarginBottom"/>
+           <Input id="email" placeholder="Enter Email" value="{/email}" class="sapUiSmallMarginBottom"/>
+           <Input id="address" placeholder="Enter Addrss" value="{/address}" class="sapUiSmallMarginBottom"/>
+           <Select id="genderSelect" change="onSelectChange">
+                <items>
+                    <core:Item key="1" text="Male"/>
+                    <core:Item key="2" text="Female"/>
+                </items>
+           </Select>
+          
+            <Button
+            id="submitButton"
+            text="Submit"
+            type="Emphasized"
+            press="onSubmit"
+            class="sapUiSmallMarginTop" />  
+        </VBox>
+     </content>
+</Page>
+</App>
+</mvc:View>

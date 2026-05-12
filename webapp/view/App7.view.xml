@@ -1,0 +1,21 @@
+<mvc:View
+    controllerName="demo.calculator.calculator.controller.App7"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+        <Title text="Dropdown Bound to JSON Model" class="sapUiSmallMarginBottom" />
+
+        <Select
+            id="dynamicSelect"
+            selectedKey="{/selectedKey}"
+            items="{/dropdownItems}"
+            change="onSelectionChange">
+
+            <core:Item
+                key="{key}"
+                text="{text}" />
+        </Select>
+    </VBox>
+</mvc:View>

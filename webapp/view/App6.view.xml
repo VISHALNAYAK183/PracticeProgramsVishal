@@ -1,0 +1,25 @@
+<mvc:View
+    controllerName="demo.calculator.calculator.controller.App6"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="Static Dropdown (Select)" class="sapUiSmallMarginBottom"/>
+
+        <Select
+            id="staticSelect"
+            change="onSelectionChange">
+
+            <items>
+                <core:Item key="1" text="Option 1"/>
+                <core:Item key="2" text="Option 2"/>
+                <core:Item key="3" text="Option 3"/>
+                <core:Item key="4" text="Option 4"/>
+            </items>
+
+        </Select>
+
+    </VBox>
+</mvc:View>

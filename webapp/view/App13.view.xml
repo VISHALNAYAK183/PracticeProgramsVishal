@@ -1,0 +1,28 @@
+<mvc:View
+    controllerName="demo.calculator.calculator.controller.App13"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="22rem">
+
+        <Title text="Multi-Field Validation" class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="nameInput2"
+            value="{/name}"
+            placeholder="Enter name"
+            class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="emailInput2"
+            value="{/email}"
+            placeholder="Enter email"
+            class="sapUiSmallMarginBottom" />
+
+        <Button
+            text="Validate"
+            type="Emphasized"
+            press="onValidate" />
+
+    </VBox>
+</mvc:View>
