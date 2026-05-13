@@ -39,7 +39,7 @@ sap.ui.define([
                 MessageToast.show("Mobile Number should be 10");
             }
 
-           // var sEmail = 
+          
 
              var sEmail = oModel.getProperty("/email").trim();
             var bEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(sEmail);
@@ -48,6 +48,7 @@ sap.ui.define([
             
             var sAddress = oModel.getProperty("/address");
 
+            
             var sGender = this.byId("genderSelect").getSelectedKey();
              if (!sEmail) {
                 oEmailInput.setValueState(ValueState.Error);

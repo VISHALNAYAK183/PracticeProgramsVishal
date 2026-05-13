@@ -19,10 +19,11 @@
         }
     },
 
+
     "sap.ui5": {
 
         "rootView": {
-            "viewName": "demo.calculator.calculator.view.RegForm",
+            "viewName": "demo.calculator.calculator.view.App23",
             "type": "XML",
             "id": "App"
         },
